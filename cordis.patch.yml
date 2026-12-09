@@ -1,0 +1,4 @@
+# dsh-esp-idf 组合包的配置层：把 ESP-IDF 工具插件插入当前 profile。
+- insert:
+    - id: esp-idf
+      name: dsh-esp-idf
