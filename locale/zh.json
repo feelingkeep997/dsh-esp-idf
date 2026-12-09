@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ESP-IDF 开发工具",
+    "description": "在 DeepSeek Harness 中新建、构建、烧录、监控和清理 ESP-IDF 工程。Agent 获得 esp_idf_create_project、esp_idf_set_target、esp_idf_build、esp_idf_flash、esp_idf_monitor、esp_idf_clean 工具，自动探测本机 ESP-IDF 环境并调用 idf.py；用户也可以用 /idf-create、/idf-target、/idf-build、/idf-flash、/idf-monitor、/idf-clean 斜杠命令触发同样操作。需要已安装 ESP-IDF（按 IDF_PATH 或 Espressif 安装器配置自动探测，或在插件 config 中设置 idfPath）。关闭插件后其工具与命令消失，不再执行任何 ESP-IDF 进程。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
