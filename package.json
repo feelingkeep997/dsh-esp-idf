@@ -5,6 +5,14 @@
   "type": "module",
   "main": "index.js",
   "icon": "./icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/feelingkeep997/dsh-esp-idf.git"
+  },
+  "homepage": "https://github.com/feelingkeep997/dsh-esp-idf#readme",
+  "bugs": {
+    "url": "https://github.com/feelingkeep997/dsh-esp-idf/issues"
+  },
   "exports": {
     ".": "./index.js",
     "./package.json": "./package.json",
