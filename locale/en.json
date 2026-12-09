@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ESP-IDF tools",
+    "description": "Create, build, flash, monitor and clean ESP-IDF projects from DeepSeek Harness. The agent gets esp_idf_create_project, esp_idf_set_target, esp_idf_build, esp_idf_flash, esp_idf_monitor and esp_idf_clean tools that run idf.py with the auto-detected ESP-IDF environment; users can also trigger the same actions with /idf-create, /idf-target, /idf-build, /idf-flash, /idf-monitor and /idf-clean slash commands. Requires an installed ESP-IDF (auto-detected from IDF_PATH or the Espressif installer config, or set idfPath in the plugin config). When the plugin is turned off, its tools and commands disappear and no ESP-IDF process runs.",
+    "detail": "docs/DETAIL.md"
+  }
+}
