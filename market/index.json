@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "title": {
+    "en": "feelingkeep ESP-IDF plugins",
+    "zh": "feelingkeep 的 ESP-IDF 插件"
+  },
+  "description": {
+    "en": "Self-hosted DSH market index for the dsh-esp-idf plugin.",
+    "zh": "dsh-esp-idf 插件的自托管 DSH 市场索引。"
+  },
+  "metadata": {
+    "categories": {
+      "dev": {
+        "title": { "en": "Development", "zh": "开发" }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-esp-idf",
+      "title": {
+        "en": "ESP-IDF Tools",
+        "zh": "ESP-IDF 开发工具"
+      },
+      "description": {
+        "en": "Agent tools and slash commands for ESP-IDF project creation, build, flash, serial monitor and clean. Requires a local ESP-IDF installation.",
+        "zh": "为 ESP-IDF 工程新建、构建、烧录、串口监控与清理提供 Agent 工具和斜杠命令。需要本机已安装 ESP-IDF。"
+      },
+      "icon": "https://raw.githubusercontent.com/feelingkeep997/dsh-esp-idf/main/icon.svg",
+      "author": "feelingkeep997",
+      "homepage": "https://github.com/feelingkeep997/dsh-esp-idf",
+      "repository": {
+        "url": "https://github.com/feelingkeep997/dsh-esp-idf"
+      },
+      "metadata": {
+        "category": "dev",
+        "keywords": ["esp-idf", "esp32", "iot", "firmware", "build", "flash"]
+      },
+      "dist-tags": {
+        "latest": "0.1.0"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796860365,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/feelingkeep997/dsh-esp-idf",
+            "commit": "f8875e52feb22317e741271008e53b92535f8dfe"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
